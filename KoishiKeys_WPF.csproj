@@ -1,0 +1,73 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="assets\koishi\down.png" />
+    <None Remove="assets\koishi\down.wav" />
+    <None Remove="assets\koishi\left.png" />
+    <None Remove="assets\koishi\left.wav" />
+    <None Remove="assets\koishi\none.png" />
+    <None Remove="assets\koishi\right.png" />
+    <None Remove="assets\koishi\right.wav" />
+    <None Remove="assets\koishi\up.png" />
+    <None Remove="assets\koishi\up.wav" />
+    <None Remove="koishi.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HandyControl" Version="3.5.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="assets\koishi\Image\koishi.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="assets\koishi\Image\down.png" />
+    <Resource Include="assets\koishi\Audio\down.wav" />
+    <Resource Include="assets\koishi\Image\left.png" />
+    <Resource Include="assets\koishi\Audio\left.wav" />
+    <Resource Include="assets\koishi\Image\none.png" />
+    <Resource Include="assets\koishi\Image\right.png" />
+    <Resource Include="assets\koishi\Audio\right.wav" />
+    <Resource Include="assets\koishi\Image\up.png" />
+    <Resource Include="assets\koishi\Audio\up.wav" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Update="Properties\Settings.Designer.cs">
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+
+</Project>

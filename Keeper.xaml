@@ -1,0 +1,17 @@
+﻿<Window x:Class="KoishiKeys_WPF.Keeper"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:KoishiKeys_WPF"
+        xmlns:hc="https://handyorg.github.io/handycontrol"
+        mc:Ignorable="d"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Title="小石头工具箱" Height="1" Width="1" Loaded="Window_Loaded">
+    <Grid>
+        <hc:NotifyIcon Height="1" Width="1" Icon="/assets/koishi/Image/koishi.ico"/>
+
+    </Grid>
+</Window>
